@@ -158,8 +158,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-<img width="1920" height="1080" alt="EXPERIMNET 7" src="https://github.com/user-attachments/assets/1a0c523b-cd30-4038-85ad-79c31d71004f" />
-
+ <img width="1042" height="576" alt="image" src="https://github.com/user-attachments/assets/2a43dfa7-7bc0-4119-8262-d643179c4531" />
 
 
 ## Viva-Voce Questions
